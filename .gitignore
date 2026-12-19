@@ -6,4 +6,8 @@ out
 scripts/work
 scripts/*.gz
 scripts/*.filter.txt
-config.bat
+
+# secrets and editor folders (restored)
+.env
+.env.local
+.vscode/*
